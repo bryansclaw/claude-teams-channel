@@ -1,0 +1,12 @@
+{
+  "name": "claude-teams-channel",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Microsoft Teams channel integration for Claude Code — relay server + local daemon",
+  "workspaces": ["relay", "local"],
+  "scripts": {
+    "build": "npm run build --workspaces",
+    "lint": "tsc --noEmit --project relay/tsconfig.json && tsc --noEmit --project local/tsconfig.json"
+  },
+  "license": "MIT"
+}
